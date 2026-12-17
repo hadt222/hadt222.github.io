@@ -1,0 +1,17 @@
+# Files Cloudflare Workers should not upload as static assets.
+# Workers rejects any single asset over 25 MiB.
+
+# Raw training data (FashionMNIST files are up to 45 MiB)
+src/data/
+
+# Repo and tooling files
+.git
+.github
+.vscode
+.wrangler
+node_modules
+wrangler.jsonc
+.assetsignore
+.gitignore
+.dev.vars*
+.env*
